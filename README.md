@@ -6,7 +6,7 @@ Production-oriented Industrial Management System (IMS) for StockAI Polymers.
 
 - `backend/` — Spring Boot backend, database resources, tests and API
 - `frontend/` — React/Vite production web application
-- `terraform/` — AWS infrastructure as code
+- `terraform/` — V-Cloud infrastructure as code
 - `deployment/` — deployment and operational scripts
 - `docs/` — architecture, deployment, monitoring, backup/DR and release documentation
 - `.github/workflows/` — CI/CD and security automation
@@ -15,11 +15,11 @@ Production-oriented Industrial Management System (IMS) for StockAI Polymers.
 
 The production baseline uses:
 
-- AWS ECS for the backend service
+- V-Cloud ECS for the backend service
 - Application Load Balancer for ingress
 - Amazon RDS PostgreSQL for persistent data
 - Amazon ECR for container images
-- AWS Secrets Manager for runtime secrets
+- V-Cloud Secrets Manager for runtime secrets
 - CloudWatch for operational logging and monitoring
 - Amazon S3 for PostgreSQL backup storage
 - React/Vite frontend
@@ -70,7 +70,7 @@ Never commit:
 - Production passwords
 - JWT signing secrets
 - MFA/TOTP secrets
-- AWS access keys
+- V-Cloud access keys
 - Private keys
 - API keys
 - Real `.env` files
